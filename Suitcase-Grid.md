@@ -18,3 +18,10 @@ Save this setting, and then save your view. Go to your view page and double-chec
 Next, we'll explore other styling options available for your suitcase grid.
 
 ## Additional Functionalities
+### Green field text
+If you'd like a field with some contrast to the rest of the theme, suitcase has styling for green text in views. To make your view field green, you need to add a class to the field.
+
+In the views UI for your view, go to the settings for the field you'd like to color green. Click on the collapsed style settings option set. You should see a series of options about field styling. Check the box for customizing the field HTML. More options should appear. Within these options, check the box labeled with "Create a CSS Class." Here, enter "luggage-gridgreen" for the field class. You should see something like this:
+![luggage-gridgreen settings](http://imgur.com/3yDfLj3.png)
+
+You can see this in action on the luggage_people view's position field and the luggage_resources view's URLs.
