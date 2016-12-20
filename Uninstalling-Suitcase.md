@@ -29,29 +29,29 @@ You might want to uninstall Suitcase completely if you are switching to Suitcase
    * theme_suitcase_interim_settings
    * theme_suitcase_settings
 
-You can delete the above variables quickly with the following drush commands:
+You can delete the above variables quickly with the following drush commands. --exact matches the variable exactly, -y says go ahead and do it without prompting, and --simulate=0 overrides simulation protection if you have that in place.
 
-    drush -y vdel suitcase_config_background_color
-    drush -y vdel suitcase_config_blackbar_display
-    drush -y vdel suitcase_config_footer_color
-    drush -y vdel suitcase_config_header_border_color
-    drush -y vdel suitcase_config_header_color
-    drush -y vdel suitcase_config_isu_nameplate_display
-    drush -y vdel suitcase_config_levels_to_show
-    drush -y vdel suitcase_config_level_1_url
-    drush -y vdel suitcase_config_level_2
-    drush -y vdel suitcase_config_level_3
-    drush -y vdel suitcase_config_level_that_is_site_name
-    drush -y vdel suitcase_config_primary_text_color
-    drush -y vdel suitcase_config_secondary_text_color
-    drush -y vdel dept_url
-    drush -y vdel header_type
-    drush -y vdel levels_to_show
-    drush -y vdel level_1_url
-    drush -y vdel level_2
-    drush -y vdel level_3
-    drush -y vdel level_that_is_site_name
-    drush -y vdel site_wordmark
-    drush -y vdel site_wordmark_fid
-    drush -y vdel theme_suitcase_interim_settings
-    drush -y vdel theme_suitcase_settings
+    drush vdel --exact -y --simulate=0 suitcase_config_background_color
+    drush vdel --exact -y --simulate=0 suitcase_config_blackbar_display
+    drush vdel --exact -y --simulate=0 suitcase_config_footer_color
+    drush vdel --exact -y --simulate=0 suitcase_config_header_border_color
+    drush vdel --exact -y --simulate=0 suitcase_config_header_color
+    drush vdel --exact -y --simulate=0 suitcase_config_isu_nameplate_display
+    drush vdel --exact -y --simulate=0 suitcase_config_levels_to_show
+    drush vdel --exact -y --simulate=0 suitcase_config_level_1_url
+    drush vdel --exact -y --simulate=0 suitcase_config_level_2
+    drush vdel --exact -y --simulate=0 suitcase_config_level_3
+    drush vdel --exact -y --simulate=0 suitcase_config_level_that_is_site_name
+    drush vdel --exact -y --simulate=0 suitcase_config_primary_text_color
+    drush vdel --exact -y --simulate=0 suitcase_config_secondary_text_color
+    drush vdel --exact -y --simulate=0 dept_url
+    drush vdel --exact -y --simulate=0 header_type
+    drush vdel --exact -y --simulate=0 levels_to_show
+    drush vdel --exact -y --simulate=0 level_1_url
+    drush vdel --exact -y --simulate=0 level_2
+    drush vdel --exact -y --simulate=0 level_3
+    drush vdel --exact -y --simulate=0 level_that_is_site_name
+    drush vdel --exact -y --simulate=0 site_wordmark
+    drush vdel --exact -y --simulate=0 site_wordmark_fid
+    drush vdel --exact -y --simulate=0 theme_suitcase_interim_settings
+    drush vdel --exact -y --simulate=0 theme_suitcase_settings
