@@ -1,3 +1,3 @@
 Welcome to the suitcase wiki!
 
-This wiki documents theming features available in suitcase.
+Please use the page navigation at the right.
